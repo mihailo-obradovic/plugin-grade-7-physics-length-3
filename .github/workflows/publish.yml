@@ -79,6 +79,34 @@ jobs:
         id: integrity
         run: echo "value=sha384-$(openssl dgst -sha384 -binary dist/index.js | openssl base64 -A)" >> "$GITHUB_OUTPUT"
 
+      # The platform validates a publish by fetching manifestUrl, so the tag has
+      # to be live on the CDN before we POST. jsDelivr ingests a fresh tag a
+      # short while after it is pushed; without this wait the register step can
+      # lose that race and fail on a 404 manifest.
+      - name: Wait for jsDelivr to serve the tag
+        if: steps.tag.outputs.exists == 'false'
+        env:
+          OWNER: ${{ github.repository_owner }}
+          REPO: ${{ github.event.repository.name }}
+          VERSION: ${{ steps.version.outputs.value }}
+        run: |
+          manifest="https://cdn.jsdelivr.net/gh/${OWNER}/${REPO}@v${VERSION}/dist/manifest.json"
+
+          for attempt in $(seq 1 30); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "${manifest}")
+
+            if [ "${code}" = "200" ]; then
+              echo "jsDelivr is serving v${VERSION} (attempt ${attempt})."
+              exit 0
+            fi
+
+            echo "attempt ${attempt}: ${code} — waiting for jsDelivr ..."
+            sleep 20
+          done
+
+          echo "::error::jsDelivr did not serve v${VERSION} within 10 minutes."
+          exit 1
+
       - name: Register with platform
         if: steps.tag.outputs.exists == 'false'
         env:
