@@ -1,4 +1,9 @@
-export const QUESTIONS_BY_LOCALE = {
+import type { PluginLocale, QuizQuestion } from './types';
+
+export const QUESTIONS_BY_LOCALE: Record<
+  PluginLocale,
+  readonly QuizQuestion[]
+> = {
   "en": [
     {
       "prompt": "Convert 250 cm to metres.",
@@ -8,7 +13,8 @@ export const QUESTIONS_BY_LOCALE = {
         "25 m",
         "250 m"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "📏"
     },
     {
       "prompt": "A race track is 5 km long. How many metres is that?",
@@ -18,7 +24,8 @@ export const QUESTIONS_BY_LOCALE = {
         "5,000 m",
         "50,000 m"
       ],
-      "answerIndex": 2
+      "answerIndex": 2,
+      "emoji": "🏁"
     },
     {
       "prompt": "How many centimetres are in 3 m?",
@@ -28,7 +35,8 @@ export const QUESTIONS_BY_LOCALE = {
         "3,000 cm",
         "0.3 cm"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "📐"
     },
     {
       "prompt": "Express 4,500 m in kilometres.",
@@ -38,7 +46,8 @@ export const QUESTIONS_BY_LOCALE = {
         "45 km",
         "450 km"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "🛣️"
     },
     {
       "prompt": "Convert 1,200 mm to metres.",
@@ -48,7 +57,8 @@ export const QUESTIONS_BY_LOCALE = {
         "12 m",
         "120 m"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "🧵"
     },
     {
       "prompt": "Which unit would you use to measure the length of a pencil?",
@@ -58,7 +68,8 @@ export const QUESTIONS_BY_LOCALE = {
         "metre (m)",
         "kilometre (km)"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "✏️"
     },
     {
       "prompt": "Which unit is best for measuring the distance between two cities?",
@@ -68,7 +79,8 @@ export const QUESTIONS_BY_LOCALE = {
         "metre (m)",
         "kilometre (km)"
       ],
-      "answerIndex": 3
+      "answerIndex": 3,
+      "emoji": "🏙️"
     },
     {
       "prompt": "Which unit would you use to measure the height of a classroom door?",
@@ -78,7 +90,8 @@ export const QUESTIONS_BY_LOCALE = {
         "metre (m)",
         "kilometre (km)"
       ],
-      "answerIndex": 2
+      "answerIndex": 2,
+      "emoji": "🚪"
     }
   ],
   "sr-latn": [
@@ -90,7 +103,8 @@ export const QUESTIONS_BY_LOCALE = {
         "25 m",
         "250 m"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "📏"
     },
     {
       "prompt": "Trkačka staza duga je 5 km. Koliko je to metara?",
@@ -100,7 +114,8 @@ export const QUESTIONS_BY_LOCALE = {
         "5.000 m",
         "50.000 m"
       ],
-      "answerIndex": 2
+      "answerIndex": 2,
+      "emoji": "🏁"
     },
     {
       "prompt": "Koliko centimetara ima u 3 m?",
@@ -110,7 +125,8 @@ export const QUESTIONS_BY_LOCALE = {
         "3.000 cm",
         "0,3 cm"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "📐"
     },
     {
       "prompt": "Izrazite 4.500 m u kilometrima.",
@@ -120,7 +136,8 @@ export const QUESTIONS_BY_LOCALE = {
         "45 km",
         "450 km"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "🛣️"
     },
     {
       "prompt": "Pretvorite 1.200 mm u metre.",
@@ -130,7 +147,8 @@ export const QUESTIONS_BY_LOCALE = {
         "12 m",
         "120 m"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "🧵"
     },
     {
       "prompt": "Kojom jedinicom biste mjerili dužinu olovke?",
@@ -140,7 +158,8 @@ export const QUESTIONS_BY_LOCALE = {
         "metar (m)",
         "kilometar (km)"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "✏️"
     },
     {
       "prompt": "Koja je jedinica najbolja za mjerenje udaljenosti između dva grada?",
@@ -150,7 +169,8 @@ export const QUESTIONS_BY_LOCALE = {
         "metar (m)",
         "kilometar (km)"
       ],
-      "answerIndex": 3
+      "answerIndex": 3,
+      "emoji": "🏙️"
     },
     {
       "prompt": "Kojom jedinicom biste mjerili visinu vrata učionice?",
@@ -160,7 +180,8 @@ export const QUESTIONS_BY_LOCALE = {
         "metar (m)",
         "kilometar (km)"
       ],
-      "answerIndex": 2
+      "answerIndex": 2,
+      "emoji": "🚪"
     }
   ],
   "sr-cyrl": [
@@ -172,7 +193,8 @@ export const QUESTIONS_BY_LOCALE = {
         "25 m",
         "250 m"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "📏"
     },
     {
       "prompt": "Тркачка стаза дуга је 5 km. Колико је то метара?",
@@ -182,7 +204,8 @@ export const QUESTIONS_BY_LOCALE = {
         "5.000 m",
         "50.000 m"
       ],
-      "answerIndex": 2
+      "answerIndex": 2,
+      "emoji": "🏁"
     },
     {
       "prompt": "Колико центиметара има у 3 m?",
@@ -192,7 +215,8 @@ export const QUESTIONS_BY_LOCALE = {
         "3.000 cm",
         "0,3 cm"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "📐"
     },
     {
       "prompt": "Изразите 4.500 m у километрима.",
@@ -202,7 +226,8 @@ export const QUESTIONS_BY_LOCALE = {
         "45 km",
         "450 km"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "🛣️"
     },
     {
       "prompt": "Претворите 1.200 mm у метре.",
@@ -212,7 +237,8 @@ export const QUESTIONS_BY_LOCALE = {
         "12 m",
         "120 m"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "🧵"
     },
     {
       "prompt": "Којом јединицом бисте мјерили дужину оловке?",
@@ -222,7 +248,8 @@ export const QUESTIONS_BY_LOCALE = {
         "метар (m)",
         "километар (km)"
       ],
-      "answerIndex": 1
+      "answerIndex": 1,
+      "emoji": "✏️"
     },
     {
       "prompt": "Која је јединица најбоља за мјерење удаљености између два града?",
@@ -232,7 +259,8 @@ export const QUESTIONS_BY_LOCALE = {
         "метар (m)",
         "километар (km)"
       ],
-      "answerIndex": 3
+      "answerIndex": 3,
+      "emoji": "🏙️"
     },
     {
       "prompt": "Којом јединицом бисте мјерили висину врата учионице?",
@@ -242,7 +270,8 @@ export const QUESTIONS_BY_LOCALE = {
         "метар (m)",
         "километар (km)"
       ],
-      "answerIndex": 2
+      "answerIndex": 2,
+      "emoji": "🚪"
     }
   ]
-} as const;
+};
