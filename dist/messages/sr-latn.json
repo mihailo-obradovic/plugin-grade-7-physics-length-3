@@ -1,0 +1,9 @@
+{
+  "title": "Pretvaranje jedinica dužine",
+  "progress": "Pitanje {done} od {total}",
+  "correct": "Bravo!",
+  "wrong": "Još ne — pokušaj ponovo!",
+  "completeTitle": "Sjajno!",
+  "completeBody": "Riješena su sva pitanja — svih {count}!",
+  "playAgain": "Igraj ponovo"
+}
